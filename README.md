@@ -271,24 +271,24 @@ data-mining-projects/
 ## 🎓 Concepts Covered
 
 ### Unsupervised Learning
-- ✅ K-Medoids clustering (partitioning)
-- ✅ Hierarchical clustering (agglomerative)
-- ✅ Silhouette analysis (cluster validation)
-- ✅ Dendrogram visualization
-- ✅ Correlation analysis
+- K-Medoids clustering (partitioning)
+- Hierarchical clustering (agglomerative)
+- Silhouette analysis (cluster validation)
+- Dendrogram visualization
+- Correlation analysis
 
 ### Supervised Learning
-- ✅ Linear Regression (continuous prediction)
-- ✅ Decision Tree Classification
-- ✅ Train/Validation/Test splitting
-- ✅ Min-Max normalization
-- ✅ MSE, MAE, Accuracy metrics
+- Linear Regression (continuous prediction)
+- Decision Tree Classification
+- Train/Validation/Test splitting
+- Min-Max normalization
+- MSE, MAE, Accuracy metrics
 
 ### Data Preprocessing
-- ✅ Missing value handling
-- ✅ Duplicate removal
-- ✅ Data sampling (stratified)
-- ✅ Feature normalization
+- Missing value handling
+- Duplicate removal
+- Data sampling (stratified)
+- Feature normalization
 
 ---
 
